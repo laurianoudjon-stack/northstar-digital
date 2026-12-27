@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Northstar Digital helps small businesses build a clear and reliable online presence.">
+  <title>Northstar Digital | A clearer digital presence</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Northstar Digital home"><span class="brand-mark">N</span> Northstar Digital</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+    <nav id="primaryNav" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DIGITAL SERVICES FOR SMALL BUSINESSES</p>
+        <h1>A clearer online presence. Built to grow.</h1>
+        <p class="lead">Northstar Digital helps small organisations explain what they do, reach the right people and create a practical foundation for future growth.</p>
+        <div class="hero-actions"><a class="button primary" href="#contact">Discuss a project</a><a class="text-link" href="#services">Explore services →</a></div>
+        <p class="micro-note">A demonstration website created for a cloud-hosting proof of concept.</p>
+      </div>
+      <div class="hero-panel" aria-label="Illustration of a digital growth dashboard">
+        <div class="panel-top"><span></span><span></span><span></span><b>northstar / overview</b></div>
+        <div class="panel-content"><p class="panel-label">YOUR NEXT STEP</p><div class="panel-number">Make it<br>meaningful<span>.</span></div>
+          <div class="metric-row"><div><strong>01</strong><small>Clear message</small></div><div><strong>02</strong><small>Useful design</small></div><div><strong>03</strong><small>Room to grow</small></div></div>
+          <div class="panel-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="services">
+      <div class="section-heading"><p class="eyebrow">WHAT WE DO</p><h2>Small steps. Strong foundations.</h2><p>Focused digital services designed around the needs of growing organisations.</p></div>
+      <div class="cards">
+        <article class="service-card"><div class="icon">✳</div><h3>Website foundations</h3><p>Responsive pages with accessible structure, clear content and a consistent visual identity.</p><a href="#contact">Learn more →</a></article>
+        <article class="service-card"><div class="icon">↗</div><h3>Digital strategy</h3><p>Practical priorities that connect business goals with a realistic digital roadmap.</p><a href="#contact">Learn more →</a></article>
+        <article class="service-card"><div class="icon">⌘</div><h3>Cloud readiness</h3><p>Simple hosting choices and deployment workflows that support maintainability and growth.</p><a href="#contact">Learn more →</a></article>
+      </div>
+    </section>
+    <section class="process" id="process"><div><p class="eyebrow">A PRACTICAL PROCESS</p><h2>From first idea<br>to live experience.</h2></div>
+      <ol><li><b>01 / Understand</b><span>Clarify the audience, purpose and essential requirements.</span></li><li><b>02 / Build</b><span>Create, review and test a focused first version.</span></li><li><b>03 / Improve</b><span>Publish, learn from feedback and make measured improvements.</span></li></ol>
+    </section>
+    <section class="about section" id="about"><div class="about-box"><p class="eyebrow">WHY NORTHSTAR</p><h2>Technology should make the next step easier.</h2><p>This fictional business is used as a realistic scenario for the project. Its website is intentionally lightweight: it does not collect personal information, process payments or depend on a database.</p></div></section>
+    <section class="contact section" id="contact"><div><p class="eyebrow">LET'S TALK</p><h2>Have a project in mind?</h2><p>Use the demonstration form to see client-side validation. No information is transmitted or stored.</p></div>
+      <form id="contactForm" novalidate><label for="name">Name</label><input id="name" name="name" autocomplete="name" required minlength="2"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><label for="message">How can we help?</label><textarea id="message" name="message" rows="4" required minlength="10"></textarea><button class="button primary" type="submit">Validate message</button><p id="formStatus" class="form-status" role="status" aria-live="polite"></p></form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">N</span> Northstar Digital</a><p>© <span id="year"></span> Northstar Digital. Demonstration project.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
